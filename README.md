@@ -1,6 +1,5 @@
 # 🌤️ Weather App — Android Studio & Java
 
-![Weather App Banner](https://github.com/VASUDEV-BHANDARI/weather-app/blob/main/Wheather%20app.jpeg)
 
 A simple Android app built with **Java** that displays real-time weather updates using the **OpenWeatherMap API**.  
 Users can search for a city to view **temperature, humidity, pressure**, and other key weather details.
